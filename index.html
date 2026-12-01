@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MT AI</title>
+<meta name="description" content="MT AI: فواتير ومخزون وتقارير لمحلك، بالعربي والإنجليزي. مجاني.">
+<style>
+:root{--bg:#0f1115;--card:#181b22;--gold:#d4a937;--tx:#f2f2f2;--mut:#aab0bb}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.7}
+.w{max-width:960px;margin:auto;padding:0 20px}
+header{padding:16px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700;font-size:22px;color:var(--gold)}
+button.lang{background:none;border:1px solid var(--gold);color:var(--gold);border-radius:8px;padding:6px 14px;cursor:pointer;font-size:15px}
+.hero{text-align:center;padding:50px 0 40px}
+.hero h1{font-size:32px;line-height:1.4;margin:0 0 12px}
+.hero p{color:var(--mut);font-size:18px;margin:0 auto 26px;max-width:620px}
+.cta{display:inline-block;background:var(--gold);color:#111;font-weight:700;padding:13px 30px;border-radius:10px;text-decoration:none}
+.note{color:var(--mut);font-size:14px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding:20px 0}
+.c{background:var(--card);border:1px solid #2a2e38;border-radius:12px;padding:18px}
+.c h3{margin:0 0 6px;color:var(--gold);font-size:18px}
+.c p{margin:0;color:var(--mut);font-size:15px}
+h2{text-align:center;margin:36px 0 6px}
+.soon{background:var(--card);border:1px dashed var(--gold);border-radius:12px;padding:18px;text-align:center;color:var(--mut)}
+footer{text-align:center;color:var(--mut);padding:36px 0;font-size:14px}
+footer a{color:var(--gold)}
+[data-l]{display:none}
+html[lang=ar] [data-l=ar],html[lang=en] [data-l=en]{display:block}
+html[lang=ar] span[data-l=ar],html[lang=en] span[data-l=en],html[lang=ar] a[data-l=ar],html[lang=en] a[data-l=en]{display:inline-block}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+<div class="logo">MT AI</div>
+<button class="lang" onclick="sw()"><span data-l="ar">English</span><span data-l="en">عربي</span></button>
+</header>
+
+<section class="hero">
+<h1 data-l="ar">فواتير ومخزون وتقارير لمحلك في مكان واحد</h1>
+<h1 data-l="en">Invoices, inventory and reports for your shop, in one place</h1>
+<p data-l="ar">MT AI برنامج بسيط للمحلات الصغيرة. سجّل فواتير البيع والشراء، تابع مخزونك، وشوف شغلك ماشي إزاي. بالعربي والإنجليزي، ومجاني.</p>
+<p data-l="en">MT AI is a simple business app for small shops. Record sales and purchase invoices, track your stock and see how your business is doing. Arabic and English. Free.</p>
+<a class="cta" id="store" href="https://apps.microsoft.com/detail/9P4WT88LB7F1"><span data-l="ar">حمّله من Microsoft Store</span><span data-l="en">Get it from Microsoft Store</span></a>
+<div class="note" data-l="ar">للويندوز. صفحة المتجر هتشتغل أول ما التطبيق يتنشر.</div>
+<div class="note" data-l="en">For Windows. The Store page goes live when the app is published.</div>
+</section>
+
+<div class="grid">
+<div class="c"><h3 data-l="ar">فواتير بيع وشراء</h3><h3 data-l="en">Sales and purchase invoices</h3><p data-l="ar">اعمل فاتورة في ثواني، واطبعها، وسجّل مرتجعات البيع.</p><p data-l="en">Create an invoice in seconds, print it, and handle sales returns.</p></div>
+<div class="c"><h3 data-l="ar">مخزون بأكواد وباركود</h3><h3 data-l="en">Inventory with barcodes</h3><p data-l="ar">لكل صنف كود، وقارئ الباركود يشتغل مع الفواتير والبحث.</p><p data-l="en">Every item has a code, and a barcode scanner works with invoices and search.</p></div>
+<div class="c"><h3 data-l="ar">تقارير وإحصائيات</h3><h3 data-l="en">Reports and statistics</h3><p data-l="ar">مبيعات ومشتريات وأرباح، تعرفها من غير حسابات على الورق.</p><p data-l="en">Sales, purchases and profit, without paper calculations.</p></div>
+<div class="c"><h3 data-l="ar">محفظة العملاء والموردين</h3><h3 data-l="en">Wallet for customers and suppliers</h3><p data-l="ar">سجّل اللي ليهم واللي عليهم، بعمليات إضافة وخصم واضحة.</p><p data-l="en">Track what each person owes or is owed, with clear add and deduct entries.</p></div>
+<div class="c"><h3 data-l="ar">مساعد MT AI</h3><h3 data-l="en">MT AI helper</h3><p data-l="ar">اسأله عن بياناتك أنت داخل البرنامج.</p><p data-l="en">Ask questions about your own data inside the app.</p></div>
+<div class="c"><h3 data-l="ar">بياناتك على جهازك</h3><h3 data-l="en">Your data stays on your device</h3><p data-l="ar">ادخل بحساب جوجل أو كضيف. فاتح أو غامق، عربي أو إنجليزي.</p><p data-l="en">Sign in with Google or continue as a guest. Light or dark, Arabic or English.</p></div>
+</div>
+
+<div class="soon">
+<span data-l="ar">قريباً: مزامنة بين الأجهزة، إرسال فواتير البيع، وإضافة مشرفين. هتكون باشتراك مدفوع في تحديث قادم.</span>
+<span data-l="en">Coming soon: cloud sync between devices, sending sales invoices and extra supervisors. These will be a paid subscription in a future update.</span>
+</div>
+
+<footer>
+<span data-l="ar">للتواصل والدعم:</span><span data-l="en">Contact and support:</span>
+<a href="mailto:aemt200@gmail.com">aemt200@gmail.com</a>
+</footer>
+</div>
+<script>
+function sw(){var h=document.documentElement,en=h.lang==='ar';h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';document.title='MT AI';}
+</script>
+</body>
+</html>
