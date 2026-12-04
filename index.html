@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MT AI</title>
-<meta name="description" content="MT AI: فواتير ومخزون وتقارير لمحلك، بالعربي والإنجليزي. مجاني.">
+<meta name="description" content="MT AI: invoices, inventory, wallet and reports for small shops. Free on Windows. Arabic and English.">
 <style>
 :root{--bg:#0f1115;--card:#181b22;--gold:#d4a937;--tx:#f2f2f2;--mut:#aab0bb}
 *{box-sizing:border-box}
@@ -23,12 +23,18 @@ button.lang{background:none;border:1px solid var(--gold);color:var(--gold);borde
 .c h3{margin:0 0 6px;color:var(--gold);font-size:18px}
 .c p{margin:0;color:var(--mut);font-size:15px}
 h2{text-align:center;margin:36px 0 6px}
-.soon{background:var(--card);border:1px dashed var(--gold);border-radius:12px;padding:18px;text-align:center;color:var(--mut)}
+.sub{text-align:center;color:var(--mut);font-size:16px;margin:0 0 4px}
+.pricing{padding-top:10px}
+.pricing .c{text-align:center}
+.amount{font-size:30px;font-weight:700;color:var(--tx);line-height:1.3;margin:6px 0 8px}
+.amount small{font-size:15px;font-weight:400;color:var(--mut)}
+.pricing .note{text-align:center}
+.dl{text-align:center;padding:34px 0 10px}
 footer{text-align:center;color:var(--mut);padding:36px 0;font-size:14px}
 footer a{color:var(--gold)}
 [data-l]{display:none}
 html[lang=ar] [data-l=ar],html[lang=en] [data-l=en]{display:block}
-html[lang=ar] span[data-l=ar],html[lang=en] span[data-l=en],html[lang=ar] a[data-l=ar],html[lang=en] a[data-l=en]{display:inline-block}
+html[lang=ar] span[data-l=ar],html[lang=en] span[data-l=en],html[lang=ar] a[data-l=ar],html[lang=en] a[data-l=en],html[lang=ar] small[data-l=ar],html[lang=en] small[data-l=en]{display:inline-block}
 </style>
 </head>
 <body>
@@ -44,8 +50,8 @@ html[lang=ar] span[data-l=ar],html[lang=en] span[data-l=en],html[lang=ar] a[data
 <p data-l="ar">MT AI برنامج بسيط للمحلات الصغيرة. سجّل فواتير البيع والشراء، تابع مخزونك، وشوف شغلك ماشي إزاي. بالعربي والإنجليزي، ومجاني.</p>
 <p data-l="en">MT AI is a simple business app for small shops. Record sales and purchase invoices, track your stock and see how your business is doing. Arabic and English. Free.</p>
 <a class="cta" id="store" href="https://apps.microsoft.com/detail/9P4WT88LB7F1"><span data-l="ar">حمّله من Microsoft Store</span><span data-l="en">Get it from Microsoft Store</span></a>
-<div class="note" data-l="ar">للويندوز. صفحة المتجر هتشتغل أول ما التطبيق يتنشر.</div>
-<div class="note" data-l="en">For Windows. The Store page goes live when the app is published.</div>
+<div class="note" data-l="ar">للويندوز. البرنامج مجاني، والمميزات المدفوعة اختيارية ومكتوبة تحت.</div>
+<div class="note" data-l="en">For Windows. The app is free. Optional paid features are listed below.</div>
 </section>
 
 <div class="grid">
@@ -57,10 +63,40 @@ html[lang=ar] span[data-l=ar],html[lang=en] span[data-l=en],html[lang=ar] a[data
 <div class="c"><h3 data-l="ar">بياناتك على جهازك</h3><h3 data-l="en">Your data stays on your device</h3><p data-l="ar">ادخل بحساب جوجل أو كضيف. فاتح أو غامق، عربي أو إنجليزي.</p><p data-l="en">Sign in with Google or continue as a guest. Light or dark, Arabic or English.</p></div>
 </div>
 
-<div class="soon">
-<span data-l="ar">قريباً: مزامنة بين الأجهزة، إرسال فواتير البيع، وإضافة مشرفين. هتكون باشتراك مدفوع في تحديث قادم.</span>
-<span data-l="en">Coming soon: cloud sync between devices, sending sales invoices and extra supervisors. These will be a paid subscription in a future update.</span>
+<section class="pricing">
+<h2 data-l="ar">الأسعار</h2>
+<h2 data-l="en">Pricing</h2>
+<p class="sub" data-l="ar">البرنامج مجاني. المميزات دي اختيارية.</p>
+<p class="sub" data-l="en">The app is free. These features are optional.</p>
+<div class="grid">
+<div class="c">
+<h3 data-l="ar">اشتراك شهري</h3><h3 data-l="en">Monthly</h3>
+<div class="amount">$15 <small data-l="ar">/ شهر</small><small data-l="en">/ month</small></div>
+<p data-l="ar">مزامنة بين الأجهزة وإرسال فواتير البيع.</p>
+<p data-l="en">Cloud sync between devices and sending sales invoices.</p>
 </div>
+<div class="c">
+<h3 data-l="ar">اشتراك سنوي</h3><h3 data-l="en">Yearly</h3>
+<div class="amount">$174 <small data-l="ar">/ سنة</small><small data-l="en">/ year</small></div>
+<p data-l="ar">نفس مميزات الاشتراك الشهري لمدة سنة.</p>
+<p data-l="en">The same features as monthly, for a year.</p>
+</div>
+<div class="c">
+<h3 data-l="ar">مشرف إضافي</h3><h3 data-l="en">Extra supervisor</h3>
+<div class="amount">$1.99 <small data-l="ar">مرة واحدة</small><small data-l="en">one-time</small></div>
+<p data-l="ar">لكل مشرف إضافي تضيفه. الحساب بييجي بمشرف رئيسي واحد مجاناً.</p>
+<p data-l="en">For each extra supervisor you add. Every account comes with one main supervisor free.</p>
+</div>
+</div>
+<p class="note" data-l="ar">الأسعار بالدولار الأمريكي.</p>
+<p class="note" data-l="en">Prices in US dollars.</p>
+</section>
+
+<section class="dl">
+<a class="cta" href="https://apps.microsoft.com/detail/9P4WT88LB7F1"><span data-l="ar">حمّل MT AI مجاناً</span><span data-l="en">Download MT AI free</span></a>
+<div class="note" data-l="ar">من Microsoft Store، لويندوز.</div>
+<div class="note" data-l="en">From Microsoft Store, for Windows.</div>
+</section>
 
 <footer>
 <span data-l="ar">للتواصل والدعم:</span><span data-l="en">Contact and support:</span>
