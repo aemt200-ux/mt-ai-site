@@ -1,110 +1,128 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
+<!doctype html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MT AI</title>
-<meta name="description" content="MT AI: invoices, inventory, wallet and reports for small shops. Free on Windows. Arabic and English.">
+<title>MT AI: invoicing, inventory and customer accounts for small shops | برنامج فواتير ومخزون وحسابات عملاء للمحلات الصغيرة</title>
+<meta name="description" content="MT AI is a free Windows app for small shops: sales and purchase invoices, returns, stock and expiry dates, profit reports, customer and supplier balances, and a built-in assistant. برنامج فواتير ومخزون وحسابات عملاء للمحلات الصغيرة.">
+<link rel="canonical" href="https://apps.microsoft.com/detail/9P4WT88LB7F1">
+<meta property="og:title" content="MT AI: invoicing and inventory for small shops">
+<meta property="og:description" content="Free Windows app. Invoices, stock, reports, customer balances and a built-in assistant.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/assistant-dark.webp">
 <style>
-:root{--bg:#0f1115;--card:#181b22;--gold:#d4a937;--tx:#f2f2f2;--mut:#aab0bb}
+:root{--bg:#0f1115;--card:#171a21;--line:#272b35;--tx:#f2f3f5;--mu:#9aa1ae;--gold:#e6b422}
 *{box-sizing:border-box}
-body{margin:0;font-family:Segoe UI,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.7}
-.w{max-width:960px;margin:auto;padding:0 20px}
-header{padding:16px 0;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:700;font-size:22px;color:var(--gold)}
-button.lang{background:none;border:1px solid var(--gold);color:var(--gold);border-radius:8px;padding:6px 14px;cursor:pointer;font-size:15px}
-.hero{text-align:center;padding:50px 0 40px}
-.hero h1{font-size:32px;line-height:1.4;margin:0 0 12px}
-.hero p{color:var(--mut);font-size:18px;margin:0 auto 26px;max-width:620px}
-.cta{display:inline-block;background:var(--gold);color:#111;font-weight:700;padding:13px 30px;border-radius:10px;text-decoration:none}
-.note{color:var(--mut);font-size:14px;margin-top:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding:20px 0}
-.c{background:var(--card);border:1px solid #2a2e38;border-radius:12px;padding:18px}
-.c h3{margin:0 0 6px;color:var(--gold);font-size:18px}
-.c p{margin:0;color:var(--mut);font-size:15px}
-h2{text-align:center;margin:36px 0 6px}
-.sub{text-align:center;color:var(--mut);font-size:16px;margin:0 0 4px}
-.pricing{padding-top:10px}
-.pricing .c{text-align:center}
-.amount{font-size:30px;font-weight:700;color:var(--tx);line-height:1.3;margin:6px 0 8px}
-.amount small{font-size:15px;font-weight:400;color:var(--mut)}
-.pricing .note{text-align:center}
-.dl{text-align:center;padding:34px 0 10px}
-footer{text-align:center;color:var(--mut);padding:36px 0;font-size:14px}
-footer a{color:var(--gold)}
-[data-l]{display:none}
-html[lang=ar] [data-l=ar],html[lang=en] [data-l=en]{display:block}
-html[lang=ar] span[data-l=ar],html[lang=en] span[data-l=en],html[lang=ar] a[data-l=ar],html[lang=en] a[data-l=en],html[lang=ar] small[data-l=ar],html[lang=en] small[data-l=en]{display:inline-block}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:800;font-size:20px;letter-spacing:.3px}.logo b{color:var(--gold)}
+nav a{color:var(--mu);text-decoration:none;margin-left:16px;font-size:14px}
+.hero{padding:44px 0 28px;text-align:center}
+h1{font-size:clamp(28px,6vw,48px);line-height:1.15;margin:0 0 14px}
+h1 span{color:var(--gold)}
+.lead{color:var(--mu);max-width:640px;margin:0 auto 24px;font-size:clamp(16px,2.6vw,19px)}
+.btn{display:inline-block;background:var(--gold);color:#15130a;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:10px;font-size:17px}
+.btn:hover{filter:brightness(1.08)}
+.note{color:var(--mu);font-size:14px;margin-top:12px}
+.shot{margin:30px auto 0;max-width:960px}
+.shot img,.gal img{width:100%;height:auto;display:block;border-radius:10px;border:2px solid var(--gold)}
+section{padding:40px 0}
+h2{font-size:clamp(22px,4vw,30px);margin:0 0 8px}
+.sub{color:var(--mu);margin:0 0 24px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px;font-size:17px;color:var(--gold)}
+.card p{margin:0;color:var(--mu);font-size:15px}
+.gal{display:grid;gap:18px;grid-template-columns:1fr}
+.gal figure{margin:0}
+.gal figcaption{color:var(--mu);font-size:14px;margin-top:8px;text-align:center}
+.price{display:grid;gap:14px;grid-template-columns:1fr}
+.price .card b{font-size:30px;display:block;margin:4px 0}
+.price small{color:var(--mu)}.price h3 small{font-weight:400}
+.free{border-color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mu);font-size:14px;text-align:center}
+#ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif;border-top:1px solid var(--line)}
+#ar .hero{text-align:center}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}.price{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
-<div class="w">
-<header>
-<div class="logo">MT AI</div>
-<button class="lang" onclick="sw()"><span data-l="ar">English</span><span data-l="en">عربي</span></button>
-</header>
+<header><div class="wrap"><div class="logo">MT <b>AI</b></div>
+<nav><a href="#features">Features</a><a href="#screens">Screens</a><a href="#pricing">Pricing</a><a href="#ar" lang="ar">العربية</a></nav></div></header>
+<main>
+<div class="wrap">
+<div class="hero">
+<h1>Invoices, stock and customer accounts <span>for small shops</span></h1>
+<p class="lead">MT AI is a Windows app that runs your shop's daily paperwork: sales and purchase invoices, stock, profit reports and customer balances. Ask the built-in assistant a question and it answers from your own sales data.</p>
+<a class="btn" href="https://apps.microsoft.com/detail/9P4WT88LB7F1">Download free on Microsoft Store</a>
+<p class="note">Windows only. Your data is stored on your device and syncs only if you turn it on.</p>
+<div class="shot"><img src="img/assistant-dark.webp" width="1366" height="768" alt="MT AI assistant answering 'What are my total sales today?' from the shop's own sales data"></div>
+</div>
+</div>
 
-<section class="hero">
-<h1 data-l="ar">فواتير ومخزون وتقارير لمتجرك في مكان واحد</h1>
-<h1 data-l="en">Invoices, inventory and reports for your shop, in one place</h1>
-<p data-l="ar">MT AI برنامج بسيط للمتاجر الصغيرة. سجّل فواتير البيع والشراء، وتابع مخزونك، واعرف كيف تسير أعمالك. بالعربية والإنجليزية، ومجاناً.</p>
-<p data-l="en">MT AI is a simple business app for small shops. Record sales and purchase invoices, track your stock and see how your business is doing. Arabic and English. Free.</p>
-<a class="cta" id="store" href="https://apps.microsoft.com/detail/9P4WT88LB7F1"><span data-l="ar">حمّله من Microsoft Store</span><span data-l="en">Get it from Microsoft Store</span></a>
-<div class="note" data-l="ar">لنظام ويندوز. البرنامج مجاني، والمميزات المدفوعة اختيارية ومذكورة أدناه.</div>
-<div class="note" data-l="en">For Windows. The app is free. Optional paid features are listed below.</div>
-</section>
-
+<section id="features"><div class="wrap">
+<h2>What you get</h2><p class="sub">The everyday tools a small shop needs, in one app.</p>
 <div class="grid">
-<div class="c"><h3 data-l="ar">فواتير بيع وشراء</h3><h3 data-l="en">Sales and purchase invoices</h3><p data-l="ar">أنشئ فاتورة في ثوانٍ، واطبعها، وسجّل مرتجعات البيع.</p><p data-l="en">Create an invoice in seconds, print it, and handle sales returns.</p></div>
-<div class="c"><h3 data-l="ar">مخزون بأكواد وباركود</h3><h3 data-l="en">Inventory with barcodes</h3><p data-l="ar">لكل صنف رمز، ويعمل قارئ الباركود مع الفواتير والبحث.</p><p data-l="en">Every item has a code, and a barcode scanner works with invoices and search.</p></div>
-<div class="c"><h3 data-l="ar">تقارير وإحصائيات</h3><h3 data-l="en">Reports and statistics</h3><p data-l="ar">مبيعات ومشتريات وأرباح، دون حسابات على الورق.</p><p data-l="en">Sales, purchases and profit, without paper calculations.</p></div>
-<div class="c"><h3 data-l="ar">محفظة العملاء والموردين</h3><h3 data-l="en">Wallet for customers and suppliers</h3><p data-l="ar">سجّل مستحقات كل عميل ومورّد وما عليه، بعمليات إضافة وخصم واضحة.</p><p data-l="en">Track what each person owes or is owed, with clear add and deduct entries.</p></div>
-<div class="c"><h3 data-l="ar">مساعد MT AI</h3><h3 data-l="en">MT AI helper</h3><p data-l="ar">اسأله عن بياناتك داخل البرنامج.</p><p data-l="en">Ask questions about your own data inside the app.</p></div>
-<div class="c"><h3 data-l="ar">بياناتك على جهازك</h3><h3 data-l="en">Your data stays on your device</h3><p data-l="ar">ادخل بحساب جوجل أو كضيف. فاتح أو غامق، بالعربية أو الإنجليزية.</p><p data-l="en">Sign in with Google or continue as a guest. Light or dark, Arabic or English.</p></div>
-</div>
+<div class="card"><h3>Sales and purchase invoices</h3><p>Make an invoice from your stock list, print it with your own logo, and keep a record of every sale and purchase.</p></div>
+<div class="card"><h3>Returns</h3><p>Record returned goods from customers. Returns are taken off your profit so the numbers stay honest.</p></div>
+<div class="card"><h3>Inventory</h3><p>See what is in stock, watch expiry dates and track products returned to suppliers.</p></div>
+<div class="card"><h3>Profit reports</h3><p>Sales, purchases, expenses and profit for any period you pick.</p></div>
+<div class="card"><h3>Customer and supplier wallet</h3><p>Keep each person's balance. Add or deduct amounts and see the full history.</p></div>
+<div class="card"><h3>Built-in assistant</h3><p>Ask "What are my total sales today?" and get an answer from your own invoices.</p></div>
+</div></div></section>
 
-<section class="pricing">
-<h2 data-l="ar">الأسعار</h2>
-<h2 data-l="en">Pricing</h2>
-<p class="sub" data-l="ar">البرنامج مجاني، وهذه المميزات اختيارية.</p>
-<p class="sub" data-l="en">The app is free. These features are optional.</p>
+<section id="screens"><div class="wrap">
+<h2>See it in use</h2><p class="sub">Screens from the current version.</p>
+<div class="gal">
+<figure><img loading="lazy" src="img/sales-dark.webp" width="1366" height="768" alt="Sales invoice screen"><figcaption>Sales invoice</figcaption></figure>
+<figure><img loading="lazy" src="img/inventory-dark.webp" width="1366" height="768" alt="Inventory screen"><figcaption>Inventory and expiry dates</figcaption></figure>
+<figure><img loading="lazy" src="img/reports-dark.webp" width="1366" height="768" alt="Reports screen"><figcaption>Reports</figcaption></figure>
+<figure><img loading="lazy" src="img/wallet-dark.webp" width="1366" height="768" alt="Customer and supplier wallet"><figcaption>Customer and supplier wallet</figcaption></figure>
+<!--LIGHT-EN-->
+</div></div></section>
+
+<section id="pricing"><div class="wrap">
+<h2>Pricing: optional paid plan, coming soon</h2><p class="sub">The app is free to download. Optional paid plan: coming soon. It is not available to buy yet. Planned prices are shown below.</p>
+<div class="price">
+<div class="card"><h3>Monthly plan <small>(coming soon)</small></h3><b>$15</b><small>per month</small></div>
+<div class="card"><h3>Yearly plan <small>(coming soon)</small></h3><b>$174</b><small>per year</small></div>
+<div class="card"><h3>Extra supervisor <small>(coming soon)</small></h3><b>$1.99</b><small>one-time, for each added supervisor</small></div>
+</div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="https://apps.microsoft.com/detail/9P4WT88LB7F1">Download free on Microsoft Store</a></p>
+<p class="note" style="text-align:center">Sign in with Google or continue as a guest. Cloud sync is optional.</p>
+</div></section>
+</main>
+
+<div id="ar" lang="ar" dir="rtl"><main>
+<div class="wrap">
+<div class="hero">
+<h1>برنامج فواتير ومخزون وحسابات عملاء <span>للمحلات الصغيرة</span></h1>
+<p class="lead">MT AI برنامج ويندوز بيدير ورق المحل اليومي: فواتير بيع وشراء، مخزون، تقارير أرباح وأرصدة العملاء. اسأل المساعد المدمج وهيجاوبك من بيانات مبيعاتك أنت.</p>
+<a class="btn" href="https://apps.microsoft.com/detail/9P4WT88LB7F1">حمّله مجانًا من Microsoft Store</a>
+<p class="note">يعمل على ويندوز فقط. بياناتك محفوظة على جهازك، وبتتزامن بس لو أنت شغّلت المزامنة.</p>
+</div></div>
+<section><div class="wrap">
+<h2>المزايا</h2>
 <div class="grid">
-<div class="c">
-<h3 data-l="ar">اشتراك شهري</h3><h3 data-l="en">Monthly</h3>
-<div class="amount">$15 <small data-l="ar">/ شهر</small><small data-l="en">/ month</small></div>
-<p data-l="ar">للمزامنة والصور والدردشة والإرسال</p>
-<p data-l="en">For sync, images, chat and sending</p>
+<div class="card"><h3>فواتير بيع وشراء</h3><p>اعمل فاتورة من قايمة مخزونك واطبعها بلوجو المحل.</p></div>
+<div class="card"><h3>مرتجعات</h3><p>سجّل المرتجعات وبتتخصم من الربح علشان الأرقام تبقى صح.</p></div>
+<div class="card"><h3>مخزون</h3><p>شوف الموجود، وتواريخ الصلاحية، والمرتجع للموردين.</p></div>
+<div class="card"><h3>تقارير أرباح</h3><p>مبيعات ومشتريات ومصروفات وربح لأي فترة تختارها.</p></div>
+<div class="card"><h3>محفظة العملاء والموردين</h3><p>رصيد كل شخص، إضافة وخصم، وسجل كامل بالعمليات.</p></div>
+<div class="card"><h3>مساعد ذكي</h3><p>اسأل «إجمالي مبيعات النهارده كام؟» وهيرد من فواتيرك.</p></div>
+</div></div></section>
+<section><div class="wrap">
+<h2>الأسعار: اشتراك اختياري، قريبًا</h2><p class="sub">التحميل مجاني. الاشتراك الاختياري: قريبًا. مش متاح للشراء دلوقتي. دي الأسعار المخططة.</p>
+<div class="price">
+<div class="card"><h3>اشتراك شهري <small>(قريبًا)</small></h3><b>$15</b><small>في الشهر</small></div>
+<div class="card"><h3>اشتراك سنوي <small>(قريبًا)</small></h3><b>$174</b><small>في السنة</small></div>
+<div class="card"><h3>مشرف إضافي <small>(قريبًا)</small></h3><b>$1.99</b><small>مرة واحدة لكل مشرف</small></div>
 </div>
-<div class="c">
-<h3 data-l="ar">اشتراك سنوي</h3><h3 data-l="en">Yearly</h3>
-<div class="amount">$174 <small data-l="ar">/ سنة</small><small data-l="en">/ year</small></div>
-<p data-l="ar">للمزامنة والصور والدردشة والإرسال</p>
-<p data-l="en">For sync, images, chat and sending</p>
-</div>
-<div class="c">
-<h3 data-l="ar">مشرف إضافي</h3><h3 data-l="en">Extra supervisor</h3>
-<div class="amount">$1.99 <small data-l="ar">مرة واحدة</small><small data-l="en">one-time</small></div>
-<p data-l="ar">لكل مشرف إضافي تضيفه، ويأتي كل حساب بمشرف رئيسي واحد مجاناً.</p>
-<p data-l="en">For each extra supervisor you add. Every account comes with one main supervisor free.</p>
-</div>
-</div>
-<p class="note" data-l="ar">الأسعار بالدولار الأمريكي.</p>
-<p class="note" data-l="en">Prices in US dollars.</p>
-</section>
-
-<section class="dl">
-<a class="cta" href="https://apps.microsoft.com/detail/9P4WT88LB7F1"><span data-l="ar">حمّل MT AI مجاناً</span><span data-l="en">Download MT AI free</span></a>
-<div class="note" data-l="ar">من Microsoft Store، لنظام ويندوز.</div>
-<div class="note" data-l="en">From Microsoft Store, for Windows.</div>
-</section>
-
-<footer>
-<span data-l="ar">للتواصل والدعم:</span><span data-l="en">Contact and support:</span>
-<a href="mailto:aemt200@gmail.com">aemt200@gmail.com</a>
-</footer>
-</div>
-<script>
-function sw(){var h=document.documentElement,en=h.lang==='ar';h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';document.title='MT AI';}
-</script>
-</body>
-</html>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="https://apps.microsoft.com/detail/9P4WT88LB7F1">حمّله مجانًا من Microsoft Store</a></p>
+</div></section></main></div>
+<footer><div class="wrap">MT AI for Windows. Free to download on the <a href="https://apps.microsoft.com/detail/9P4WT88LB7F1">Microsoft Store</a>.</div></footer>
+</body></html>
