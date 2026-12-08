@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Invoice Generator — No Signup, No Watermark | MT AI</title>
+<meta name="description" content="Make a professional invoice in your browser in under a minute. Free, no signup, no watermark. Add items, tax and discount, then print or save as PDF. Nothing is uploaded: your invoice stays on your device.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://aemt200-ux.github.io/mt-ai-site/invoice.html">
+<link rel="alternate" hreflang="en" href="https://aemt200-ux.github.io/mt-ai-site/invoice.html">
+<link rel="alternate" hreflang="ar" href="https://aemt200-ux.github.io/mt-ai-site/ar/">
+<link rel="alternate" hreflang="x-default" href="https://aemt200-ux.github.io/mt-ai-site/invoice.html">
+<meta property="og:site_name" content="MT AI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Invoice Generator — No Signup, No Watermark">
+<meta property="og:description" content="Type your items, print or save as PDF. Free, no account, no watermark, and your invoice never leaves your browser.">
+<meta property="og:url" content="https://aemt200-ux.github.io/mt-ai-site/invoice.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Invoice Generator — No Signup, No Watermark">
+<meta name="twitter:description" content="Type your items, print or save as PDF. Free, no account, no watermark.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Free Invoice Generator by MT AI","url":"https://aemt200-ux.github.io/mt-ai-site/invoice.html","applicationCategory":"BusinessApplication","operatingSystem":"Any browser","browserRequirements":"Requires JavaScript","description":"A free online invoice generator that runs in your browser. No signup, no watermark, no upload. Fill in your details and items, then print or save the invoice as a PDF.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["No signup","No watermark","Print or save as PDF","Tax and discount","Multi-currency","Works offline","Data stays on your device"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this invoice generator really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The invoice maker is free, with no account, no trial and no watermark on the invoice you print or save. There is nothing to buy and nothing to subscribe to."}},{"@type":"Question","name":"Do I need to sign up?","acceptedAnswer":{"@type":"Answer","text":"No. There is no account and no email field to fill in. Open the page, type your invoice and print it."}},{"@type":"Question","name":"Where is my invoice data stored?","acceptedAnswer":{"@type":"Answer","text":"In your own browser, on your device. The page does not send your invoice, your customer names or your prices to any server. If you clear your browser data, the draft is gone, so print or save the PDF before you close the tab."}},{"@type":"Question","name":"How do I save the invoice as a PDF?","acceptedAnswer":{"@type":"Answer","text":"Press the Print / Save as PDF button and choose Save as PDF (or Microsoft Print to PDF) as the destination in the print window. The invoice is laid out for A4 paper."}},{"@type":"Question","name":"Does it work without internet?","acceptedAnswer":{"@type":"Answer","text":"Once the page has loaded it keeps working if your connection drops, because everything runs inside the page. Your browser keeps the draft, so you can come back and finish it."}},{"@type":"Question","name":"Can I use it for my shop with stock and barcode scanning?","acceptedAnswer":{"@type":"Answer","text":"This page makes single invoices. MT AI, the free Windows app from the same maker, adds stock, purchase invoices, returns, profit reports, a customer and supplier wallet and barcode scanning. It is free on the Microsoft Store."}}]}</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#272b35;--tx:#f2f3f5;--mu:#9aa1ae;--gold:#e6b422;--paper:#ffffff;--ink:#14171c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{padding:16px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;letter-spacing:.3px;text-decoration:none;color:var(--tx)}.logo b{color:var(--gold)}
+nav a{color:var(--mu);text-decoration:none;margin-left:16px;font-size:14px}
+nav a:hover{color:var(--tx)}
+.hero{padding:34px 0 10px;text-align:center}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:0 0 10px}
+h1 span{color:var(--gold)}
+.lead{color:var(--mu);max-width:680px;margin:0 auto;font-size:clamp(15px,2.4vw,18px)}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+.badges li{background:#1d2230;border:1px solid var(--line);color:var(--tx);font-size:13px;padding:5px 11px;border-radius:999px}
+.app{display:grid;gap:20px;grid-template-columns:1fr;padding:26px 0 10px;align-items:start}
+@media(min-width:980px){.app{grid-template-columns:minmax(0,420px) minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.panel h2{font-size:16px;margin:0 0 12px;color:var(--gold);letter-spacing:.2px;text-transform:uppercase}
+fieldset{border:0;margin:0 0 16px;padding:0}
+legend{font-size:13px;color:var(--mu);text-transform:uppercase;letter-spacing:.4px;margin-bottom:8px;padding:0}
+label{display:block;font-size:13px;color:var(--mu);margin:0 0 4px}
+input,select,textarea,button{font:inherit;color:inherit}
+input[type=text],input[type=date],input[type=number],select,textarea{width:100%;background:#0d1016;border:1px solid var(--line);border-radius:8px;padding:9px 10px;color:var(--tx);font-size:14px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+textarea{min-height:64px;resize:vertical}
+.row{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-bottom:10px}
+.row.one{grid-template-columns:1fr}
+.row.three{grid-template-columns:1fr 1fr 1fr}
+.items{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.items .head,.items .line{display:grid;grid-template-columns:1fr 58px 84px 78px 30px;gap:6px;padding:8px;align-items:center}
+.items .head{background:#1d2230;font-size:12px;color:var(--mu);text-transform:uppercase;letter-spacing:.4px}
+.items .line{border-top:1px solid var(--line)}
+.items .line input{padding:7px 8px;font-size:13px}
+.items .amt{font-size:13px;text-align:right;color:var(--tx);white-space:nowrap}
+.del{background:transparent;border:1px solid var(--line);border-radius:6px;color:var(--mu);cursor:pointer;width:26px;height:26px;line-height:1;padding:0}
+.del:hover{color:#ff8f8f;border-color:#5a2b2b}
+.addrow{margin-top:8px;background:#1d2230;border:1px dashed var(--line);border-radius:8px;color:var(--tx);padding:8px 12px;cursor:pointer;font-size:13px}
+.addrow:hover{border-color:var(--gold);color:var(--gold)}
+.totals{margin-top:6px}
+.totals div{display:flex;justify-content:space-between;font-size:14px;padding:4px 0;color:var(--mu)}
+.totals div b{color:var(--tx)}
+.totals .grand{border-top:1px solid var(--line);margin-top:6px;padding-top:8px;font-size:18px;color:var(--tx)}
+.totals .grand b{color:var(--gold)}
+.actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--gold);color:#15130a;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:9px;border:0;cursor:pointer;font-size:15px}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--tx);font-weight:600}
+.hint{color:var(--mu);font-size:12px;margin:10px 0 0}
+.previewwrap{position:sticky;top:12px}
+.previewbar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mu);margin:0 0 8px}
+.doc{background:var(--paper);color:var(--ink);border-radius:10px;padding:30px 30px 24px;box-shadow:0 12px 30px rgba(0,0,0,.35);min-height:520px;font-size:13px}
+.doc h3{font-size:26px;margin:0;letter-spacing:.5px;text-transform:uppercase;color:#111}
+.doc .top{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;border-bottom:2px solid #e6b422;padding-bottom:14px;margin-bottom:16px}
+.doc .from{text-align:right;font-size:12px;line-height:1.45;color:#4a5058;max-width:45%}
+.doc .from b{color:#111;font-size:14px;display:block;margin-bottom:2px}
+.doc .meta{font-size:12px;color:#4a5058;line-height:1.6}
+.doc .meta b{color:#111}
+.doc .billto{margin:0 0 16px;font-size:12px;line-height:1.5;color:#4a5058}
+.doc .billto b{display:block;color:#111;font-size:13px;margin-bottom:2px}
+.doc table{width:100%;border-collapse:collapse;font-size:12px}
+.doc th{text-align:left;background:#f4f5f7;color:#4a5058;font-weight:600;padding:7px 6px;border-bottom:1px solid #e3e5e9;text-transform:uppercase;font-size:10px;letter-spacing:.5px}
+.doc td{padding:7px 6px;border-bottom:1px solid #eceef1;vertical-align:top}
+.doc td.n,.doc th.n{text-align:right;white-space:nowrap}
+.doc .sum{display:flex;justify-content:flex-end;margin-top:12px}
+.doc .sum table{width:auto;min-width:230px}
+.doc .sum td{border:0;padding:3px 0}
+.doc .sum td:last-child{text-align:right;padding-left:20px;white-space:nowrap}
+.doc .sum .grand td{border-top:1px solid #d7dae0;padding-top:7px;font-size:15px;font-weight:700;color:#111}
+.doc .notes{margin-top:18px;font-size:11px;color:#4a5058;border-top:1px solid #eceef1;padding-top:10px;white-space:pre-wrap}
+.doc .thanks{margin-top:10px;font-size:11px;color:#8a9099}
+section{padding:34px 0}
+h2.sec{font-size:clamp(21px,3.6vw,28px);margin:0 0 8px}
+.sub{color:var(--mu);margin:0 0 20px;max-width:760px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px;font-size:16px;color:var(--gold)}
+.card p{margin:0;color:var(--mu);font-size:14px}
+.cta{background:linear-gradient(180deg,#1b1f29,#14171e);border:1px solid var(--gold);border-radius:14px;padding:22px;display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.cta h3{margin:0 0 4px;font-size:19px}
+.cta p{margin:0;color:var(--mu);font-size:14px;max-width:620px}
+ol.steps{padding-left:20px;color:var(--mu);font-size:15px}
+ol.steps li{margin-bottom:8px}
+ol.steps b{color:var(--tx)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:600}
+details p{color:var(--mu);font-size:14px;margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mu);font-size:14px;text-align:center}
+@media print{
+  body{background:#fff;color:#000}
+  header,.hero,.panel.form,.no-print,footer,.cta,section{display:none!important}
+  .app{display:block;padding:0}
+  .previewwrap{position:static}
+  .doc{box-shadow:none;border-radius:0;padding:0;min-height:0;font-size:12px}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="./">MT <b>AI</b></a>
+<nav><a href="#maker">Invoice maker</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="./">MT AI app</a><a href="https://apps.microsoft.com/detail/9P4WT88LB7F1">Microsoft Store</a></nav>
+</div></header>
+
+<main>
+<div class="wrap">
+<div class="hero">
+<h1>Free invoice generator <span>with no signup</span></h1>
+<p class="lead">Type your details and items, then print or save a clean A4 invoice as a PDF. No account, no watermark, no upload. Your invoice stays in this browser on your device.</p>
+<ul class="badges"><li>No signup</li><li>No watermark</li><li>Print or PDF</li><li>Tax and discount</li><li>12 currencies</li><li>Works offline</li></ul>
+</div>
+
+<div class="app" id="maker">
+  <div class="panel form">
+    <h2>Your invoice</h2>
+    <fieldset>
+      <legend>From (your business)</legend>
+      <div class="row one"><div><label for="bizName">Business name</label><input id="bizName" type="text" placeholder="Northwind Hardware" autocomplete="organization"></div></div>
+      <div class="row one"><div><label for="bizAddr">Address</label><textarea id="bizAddr" placeholder="14 Market Street, Tahta, Sohag"></textarea></div></div>
+      <div class="row"><div><label for="bizEmail">Email</label><input id="bizEmail" type="text" placeholder="shop@example.com" autocomplete="email"></div><div><label for="bizPhone">Phone</label><input id="bizPhone" type="text" placeholder="+20 100 000 0000" autocomplete="tel"></div></div>
+    </fieldset>
+    <fieldset>
+      <legend>Bill to (your customer)</legend>
+      <div class="row one"><div><label for="cliName">Customer name</label><input id="cliName" type="text" placeholder="Walk-in customer"></div></div>
+      <div class="row one"><div><label for="cliAddr">Address or email</label><textarea id="cliAddr" placeholder="Optional"></textarea></div></div>
+    </fieldset>
+    <fieldset>
+      <legend>Invoice details</legend>
+      <div class="row three">
+        <div><label for="invNo">Number</label><input id="invNo" type="text" placeholder="INV-0001"></div>
+        <div><label for="invDate">Issue date</label><input id="invDate" type="date"></div>
+        <div><label for="invDue">Due date</label><input id="invDue" type="date"></div>
+      </div>
+      <div class="row"><div><label for="cur">Currency</label><select id="cur"></select></div>
+      <div><label for="taxPct">Tax %</label><input id="taxPct" type="number" min="0" step="0.1" value="0" inputmode="decimal"></div></div>
+    </fieldset>
+    <fieldset>
+      <legend>Items</legend>
+      <div class="items">
+        <div class="head"><span>Description</span><span>Qty</span><span>Price</span><span class="amt">Amount</span><span></span></div>
+        <div id="lines"></div>
+      </div>
+      <button class="addrow" id="addLine" type="button">+ Add item</button>
+    </fieldset>
+    <fieldset>
+      <legend>Discount and notes</legend>
+      <div class="row"><div><label for="discVal">Discount</label><input id="discVal" type="number" min="0" step="0.01" value="0" inputmode="decimal"></div>
+      <div><label for="discType">Discount type</label><select id="discType"><option value="pct">Percent %</option><option value="amt">Amount</option></select></div></div>
+      <div class="row one"><div><label for="notes">Notes or payment terms</label><textarea id="notes" placeholder="Payment within 14 days. Thank you."></textarea></div></div>
+    </fieldset>
+    <div class="totals">
+      <div><span>Subtotal</span><b id="tSub">0.00</b></div>
+      <div><span>Discount</span><b id="tDisc">0.00</b></div>
+      <div><span>Tax</span><b id="tTax">0.00</b></div>
+      <div class="grand"><span>Total due</span><b id="tTotal">0.00</b></div>
+    </div>
+    <div class="actions">
+      <button class="btn" id="printBtn" type="button">Print / Save as PDF</button>
+      <button class="btn ghost" id="newBtn" type="button">New invoice</button>
+    </div>
+    <p class="hint">Your draft saves in this browser as you type. Nothing is sent anywhere.</p>
+  </div>
+
+  <div class="previewwrap">
+    <div class="previewbar no-print"><span>Live preview</span><span id="docCur">USD</span></div>
+    <div class="doc" id="doc">
+      <div class="top">
+        <h3>Invoice</h3>
+        <div class="from"><b id="dBiz">Your business</b><span id="dBizInfo"></span></div>
+      </div>
+      <div class="meta">
+        <div><b>Invoice #</b> <span id="dNo">INV-0001</span></div>
+        <div><b>Issued</b> <span id="dDate">—</span></div>
+        <div><b>Due</b> <span id="dDue">—</span></div>
+      </div>
+      <div class="billto" style="margin-top:14px"><b>Bill to</b><span id="dCli">Customer</span></div>
+      <table>
+        <thead><tr><th>Description</th><th class="n">Qty</th><th class="n">Price</th><th class="n">Amount</th></tr></thead>
+        <tbody id="dRows"></tbody>
+      </table>
+      <div class="sum"><table>
+        <tr><td>Subtotal</td><td id="dSub">0.00</td></tr>
+        <tr id="dDiscRow"><td>Discount</td><td id="dDisc">0.00</td></tr>
+        <tr><td>Tax</td><td id="dTax">0.00</td></tr>
+        <tr class="grand"><td>Total due</td><td id="dTotal">0.00</td></tr>
+      </table></div>
+      <div class="notes" id="dNotes" style="display:none"></div>
+      <div class="thanks">Made with the free invoice generator by MT AI</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="wrap">
+<section id="how">
+  <h2 class="sec">Make an invoice in three steps</h2>
+  <p class="sub">No account, no email, no "start your free trial". The invoice is on screen while you type, so you see exactly what your customer will get.</p>
+  <div class="grid">
+    <div class="card"><h3>1. Fill in the two sides</h3><p>Your shop name and address on one side, your customer on the other, plus an invoice number and the dates.</p></div>
+    <div class="card"><h3>2. Add the items</h3><p>One line per product or service with quantity and price. Add tax as a percentage and a discount as a percentage or a fixed amount.</p></div>
+    <div class="card"><h3>3. Print or save as PDF</h3><p>Press Print / Save as PDF and pick "Save as PDF" in the print window. Send the file by email or WhatsApp, or print it on paper.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="sec">What a small-business invoice needs</h2>
+  <p class="sub">An invoice is the paper that gets you paid. These are the parts accountants and tax offices expect to see, and every one of them is on the invoice you make above.</p>
+  <div class="grid">
+    <div class="card"><h3>The word invoice and a number</h3><p>A unique number such as INV-0001 lets you and your customer find the same document later. Number invoices in order and never reuse a number.</p></div>
+    <div class="card"><h3>Both parties</h3><p>Your business name, address and contact details, and the customer's name and address. For a walk-in sale the customer side can be short.</p></div>
+    <div class="card"><h3>Dates and terms</h3><p>The issue date and the date payment is due. "Payment within 14 days" on the notes line is enough for most small shops.</p></div>
+    <div class="card"><h3>Itemised lines</h3><p>What was sold, how many, the unit price and the line amount. Itemised lines are what stop arguments about the total.</p></div>
+    <div class="card"><h3>Tax and discount shown separately</h3><p>Show tax as its own line with the rate, and discounts before tax so the arithmetic is obvious to anyone checking it.</p></div>
+    <div class="card"><h3>A clear total due</h3><p>One number at the bottom, in the currency you and the customer agreed, so nobody has to add anything up.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="cta">
+    <div>
+      <h3>Selling from a shop, not just sending invoices?</h3>
+      <p>MT AI is a free Windows app from the same maker. It keeps your stock and item codes, records sales and purchase invoices, handles returns, prints with your logo, shows profit reports and keeps a balance for every customer and supplier. Barcode scanner support is built in. Optional cloud sync is the only paid part.</p>
+    </div>
+    <a class="btn" href="https://apps.microsoft.com/detail/9P4WT88LB7F1">Get MT AI free on the Microsoft Store</a>
+  </div>
+</section>
+
+<section id="faq">
+  <h2 class="sec">Questions</h2>
+  <p class="sub">Short answers about the invoice generator.</p>
+  <details open><summary>Is this invoice generator really free?</summary><p>Yes. No account, no trial, no watermark on the invoice you print or save. There is nothing to buy.</p></details>
+  <details><summary>Do I need to sign up?</summary><p>No. There is no account and no email field. Open the page, type, print.</p></details>
+  <details><summary>Where is my invoice data stored?</summary><p>In your browser on your device. The page does not send your invoice, your customer names or your prices to any server. If you clear your browser data the draft is gone, so save the PDF before you close the tab.</p></details>
+  <details><summary>How do I save the invoice as a PDF?</summary><p>Press Print / Save as PDF and choose Save as PDF (or Microsoft Print to PDF) as the destination in the print window. The layout is set for A4 paper.</p></details>
+  <details><summary>Does it work offline?</summary><p>Once the page has loaded it keeps working if your connection drops, because everything runs inside the page. Your draft stays in the browser for next time.</p></details>
+  <details><summary>Can it handle stock, purchases and barcode scanning?</summary><p>Not this page: it makes single invoices. The free MT AI Windows app does stock, purchase invoices, returns, profit reports, customer balances and barcode scanning. <a href="https://apps.microsoft.com/detail/9P4WT88LB7F1">It is free on the Microsoft Store</a>.</p></details>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap">Free invoice generator by <a href="./">MT AI</a>. No signup, no watermark, nothing uploaded. · <a href="https://apps.microsoft.com/detail/9P4WT88LB7F1">MT AI for Windows on the Microsoft Store</a></div></footer>
+
+<script>
+(function(){
+  "use strict";
+  var KEY="mtai_invoice_v1";
+  var CURS=[["USD","$"],["EUR","€"],["GBP","£"],["EGP","E£"],["SAR","SAR"],["AED","AED"],["CAD","C$"],["AUD","A$"],["INR","₹"],["NGN","₦"],["KES","KSh"],["ZAR","R"]];
+  var $=function(id){return document.getElementById(id)};
+  var state={bizName:"",bizAddr:"",bizEmail:"",bizPhone:"",cliName:"",cliAddr:"",invNo:"",invDate:"",invDue:"",cur:"USD",taxPct:0,discVal:0,discType:"pct",notes:"",items:[{d:"",q:1,p:0}]};
+
+  var curSel=$("cur");
+  CURS.forEach(function(c){var o=document.createElement("option");o.value=c[0];o.textContent=c[0]+" ("+c[1]+")";curSel.appendChild(o)});
+
+  function todayISO(off){var d=new Date();d.setDate(d.getDate()+(off||0));return d.toISOString().slice(0,10)}
+  function fmt(n){
+    var c=state.cur||"USD";
+    try{return new Intl.NumberFormat(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}).format(n)}catch(e){return n.toFixed(2)}
+  }
+  function sym(){
+    for(var i=0;i<CURS.length;i++){if(CURS[i][0]===state.cur)return CURS[i][1]}
+    return state.cur;
+  }
+  function money(n){return sym()+" "+fmt(n)}
+  function num(v){var x=parseFloat(v);return isFinite(x)?x:0}
+
+  function nextNumber(){
+    var n=1;
+    try{n=parseInt(localStorage.getItem("mtai_invoice_seq")||"0",10)+1}catch(e){n=1}
+    try{localStorage.setItem("mtai_invoice_seq",String(n))}catch(e){}
+    return "INV-"+("0000"+n).slice(-4);
+  }
+
+  function calc(){
+    var sub=0;
+    state.items.forEach(function(it){sub+=num(it.q)*num(it.p)});
+    var disc=state.discType==="pct"?sub*num(state.discVal)/100:num(state.discVal);
+    if(disc>sub)disc=sub;
+    var tax=(sub-disc)*num(state.taxPct)/100;
+    var total=sub-disc+tax;
+    return {sub:sub,disc:disc,tax:tax,total:total};
+  }
+
+  function renderLines(){
+    var box=$("lines");
+    box.innerHTML="";
+    state.items.forEach(function(it,i){
+      var row=document.createElement("div");
+      row.className="line";
+      row.innerHTML='<input type="text" data-i="'+i+'" data-f="d" placeholder="Item or service" value="'+esc(it.d)+'">'+
+        '<input type="number" min="0" step="1" data-i="'+i+'" data-f="q" value="'+esc(it.q)+'" inputmode="decimal" aria-label="Quantity">'+
+        '<input type="number" min="0" step="0.01" data-i="'+i+'" data-f="p" value="'+esc(it.p)+'" inputmode="decimal" aria-label="Unit price">'+
+        '<span class="amt">'+esc(money(num(it.q)*num(it.p)))+'</span>'+
+        '<button class="del" type="button" data-del="'+i+'" aria-label="Remove item">×</button>';
+      box.appendChild(row);
+    });
+  }
+  function esc(v){return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+
+  function renderDoc(){
+    var c=calc();
+    $("dBiz").textContent=state.bizName||"Your business";
+    var info=[];
+    if(state.bizAddr)info.push(esc(state.bizAddr).replace(/\n/g,"<br>"));
+    var contact=[state.bizEmail,state.bizPhone].filter(Boolean).join(" · ");
+    if(contact)info.push(esc(contact));
+    $("dBizInfo").innerHTML=info.join("<br>");
+    $("dNo").textContent=state.invNo||"—";
+    $("dDate").textContent=state.invDate||"—";
+    $("dDue").textContent=state.invDue||"—";
+    $("dCli").innerHTML=(esc(state.cliName||"Customer"))+(state.cliAddr?"<br>"+esc(state.cliAddr).replace(/\n/g,"<br>"):"");
+    var rows="";
+    state.items.forEach(function(it){
+      if(!it.d&&!num(it.q)&&!num(it.p))return;
+      rows+="<tr><td>"+esc(it.d||"Item")+"</td><td class='n'>"+esc(it.q)+"</td><td class='n'>"+esc(money(num(it.p)))+"</td><td class='n'>"+esc(money(num(it.q)*num(it.p)))+"</td></tr>";
+    });
+    if(!rows)rows="<tr><td colspan='4' style='color:#9aa1ae'>Add an item on the left</td></tr>";
+    $("dRows").innerHTML=rows;
+    $("dSub").textContent=money(c.sub);
+    $("dDisc").textContent="-"+money(c.disc);
+    $("dDiscRow").style.display=c.disc>0?"":"none";
+    $("dTax").textContent=money(c.tax);
+    $("dTotal").textContent=money(c.total);
+    $("dNotes").style.display=state.notes?"block":"none";
+    $("dNotes").textContent=state.notes;
+    $("docCur").textContent=state.cur;
+    $("tSub").textContent=money(c.sub);
+    $("tDisc").textContent=money(c.disc);
+    $("tTax").textContent=money(c.tax);
+    $("tTotal").textContent=money(c.total);
+  }
+
+  function renderAll(){renderLines();renderDoc()}
+
+  function syncForm(){
+    $("bizName").value=state.bizName;$("bizAddr").value=state.bizAddr;$("bizEmail").value=state.bizEmail;$("bizPhone").value=state.bizPhone;
+    $("cliName").value=state.cliName;$("cliAddr").value=state.cliAddr;
+    $("invNo").value=state.invNo;$("invDate").value=state.invDate;$("invDue").value=state.invDue;
+    $("cur").value=state.cur;$("taxPct").value=state.taxPct;$("discVal").value=state.discVal;$("discType").value=state.discType;
+    $("notes").value=state.notes;
+  }
+
+  function save(){
+    try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+  }
+
+  function bindText(id,field){
+    $(id).addEventListener("input",function(e){state[field]=e.target.value;renderDoc();save()});
+  }
+
+  function init(){
+    var raw=null;
+    try{raw=localStorage.getItem(KEY)}catch(e){}
+    if(raw){try{var o=JSON.parse(raw);if(o&&typeof o==="object"){for(var k in state){if(k in o)state[k]=o[k]}if(!state.items||!state.items.length)state.items=[{d:"",q:1,p:0}]}}catch(e){}}
+    if(!state.invNo)state.invNo=nextNumber();
+    if(!state.invDate)state.invDate=todayISO(0);
+    if(!state.invDue)state.invDue=todayISO(14);
+    syncForm();renderAll();
+
+    bindText("bizName","bizName");bindText("bizAddr","bizAddr");bindText("bizEmail","bizEmail");bindText("bizPhone","bizPhone");
+    bindText("cliName","cliName");bindText("cliAddr","cliAddr");
+    bindText("invNo","invNo");bindText("invDate","invDate");bindText("invDue","invDue");
+    bindText("notes","notes");
+    $("taxPct").addEventListener("input",function(e){state.taxPct=e.target.value;renderDoc();save()});
+    $("discVal").addEventListener("input",function(e){state.discVal=e.target.value;renderDoc();save()});
+    $("discType").addEventListener("change",function(e){state.discType=e.target.value;renderDoc();save()});
+    $("cur").addEventListener("change",function(e){state.cur=e.target.value;renderAll();save()});
+
+    $("lines").addEventListener("input",function(e){
+      var t=e.target;
+      if(t.dataset&&t.dataset.i!=null&&t.dataset.f){
+        var i=parseInt(t.dataset.i,10),f=t.dataset.f;
+        state.items[i][f]=t.value;
+        var cell=t.parentNode.querySelector(".amt");
+        if(cell)cell.textContent=money(num(state.items[i].q)*num(state.items[i].p));
+        renderDoc();save();
+      }
+    });
+    $("lines").addEventListener("click",function(e){
+      var b=e.target.closest?e.target.closest("[data-del]"):null;
+      if(!b)return;
+      var i=parseInt(b.getAttribute("data-del"),10);
+      state.items.splice(i,1);
+      if(!state.items.length)state.items=[{d:"",q:1,p:0}];
+      renderAll();save();
+    });
+    $("addLine").addEventListener("click",function(){state.items.push({d:"",q:1,p:0});renderAll();save()});
+    $("printBtn").addEventListener("click",function(){window.print()});
+    $("newBtn").addEventListener("click",function(){
+      if(!window.confirm("Start a new invoice? The current one is cleared from this browser."))return;
+      state.items=[{d:"",q:1,p:0}];state.cliName="";state.cliAddr="";state.notes="";state.discVal=0;state.taxPct=0;
+      state.invNo=nextNumber();state.invDate=todayISO(0);state.invDue=todayISO(14);
+      syncForm();renderAll();save();
+    });
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
+</script>
+</body>
+</html>
