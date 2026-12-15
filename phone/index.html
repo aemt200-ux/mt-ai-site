@@ -1361,7 +1361,7 @@ const RCVT=(lb)=>`<div class="r"><input data-f="rcvc" data-ph="rcvph" autocomple
 const MTSubStatus={state:'unavailable',verified:false,plan:'none',expiresAt:0,credits:0};
 let MTSubOpen=false;
 const MT_CHECKOUT='https://buy.polar.sh/polar_cl_IR0gZIyUGcq7N6zqDHWzjUzps3n4f1myAw9JV0MiCgS';
-const MT_PRICE={monthly:15,yearly:174,credit:1.99};
+const MT_PRICE={monthly:29.99,yearly:313.2,credit:1.99};
 function MTSubInline(){return MTSubStatus.verified===true?'<section class="mtsub" aria-label="Subscription">'+MTSubContents()+'</section>':'<button class="b mtplus" type="button" data-mtopen="1">MT AI PLUS <i class="mtlk">'+MTCROWN+'</i></button>'}
 function MTSubCard(){return '<div data-mtsub="1">'+MTSubInline()+'</div>'}
 Object.assign(D,{
@@ -3166,16 +3166,16 @@ var ADVIMG={'mon-ar-d':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA1wAAAHkCA
 var ADVTS={
  ar:{pill:'عرض الاشتراك',h1:'شغّل متجرك من ',h1b:'تطبيق واحد',sub:'ويندوز سطح المكتب + لابتوب + موبايل',
    f:['الفواتير','المخزون','التقارير'],
-   m:['شهري','$15','للمزامنة والصور والدردشة والإرسال'],
-   y:['سنوي','$174','للمزامنة والصور والدردشة والإرسال'],
+   m:['شهري','$29.99','للمزامنة والصور والدردشة والإرسال'],
+   y:['سنوي','$313.20','للمزامنة والصور والدردشة والإرسال'],
    x:['إضافة مشرف','$1.99','لكل مشرف، اشتراك منفصل'],
-   best:'أفضل قيمة',save:'توفير ٣٪ تقريبًا',cta:'اشترك الآن',cls:'إغلاق',mark:'MT AI'},
+   best:'أفضل قيمة',save:'توفير ١٣٪ تقريبًا',cta:'اشترك الآن',cls:'إغلاق',mark:'MT AI'},
  en:{pill:'Subscription offer',h1:'Run your shop from ',h1b:'one app',sub:'Windows desktop + laptop + phone',
    f:['Invoices','Inventory','Reports'],
-   m:['Monthly','$15','For sync, images, chat and sending'],
-   y:['Yearly','$174','For sync, images, chat and sending'],
+   m:['Monthly','$29.99','For sync, images, chat and sending'],
+   y:['Yearly','$313.20','For sync, images, chat and sending'],
    x:['Extra supervisor','$1.99','Per supervisor, a separate subscription'],
-   best:'Best value',save:'Save about 3%',cta:'Subscribe now',cls:'Close',mark:'MT AI'}
+   best:'Best value',save:'Save about 13%',cta:'Subscribe now',cls:'Close',mark:'MT AI'}
 };
 function ADVI(k){return ADVIMG[k+'-'+L+'-'+(document.body.classList.contains('light')?'l':'d')]||''}
 function ADVHTML(){
